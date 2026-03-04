@@ -1,3 +1,4 @@
+
 # ⚡ SkillSwap — Student Skill Exchange Platform
 
 A full-stack MERN application where students exchange skills with each other. Built with a dark, futuristic design aesthetic.
@@ -187,3 +188,5 @@ The platform uses a custom dark design system with:
 3. Commit your changes
 4. Push to the branch
 5. Open a Pull Request
+=======
+
