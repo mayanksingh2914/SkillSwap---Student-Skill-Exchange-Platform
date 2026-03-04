@@ -1,0 +1,192 @@
+.exchanges-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.type-filter {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-card2);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.type-btn {
+  padding: 6px 14px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+  border: none;
+  background: none;
+}
+
+.type-btn.active {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+/* Exchange Cards */
+.exchanges-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.exchange-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  transition: all 0.3s;
+}
+
+.exchange-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-glow);
+}
+
+.exchange-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.exchange-user-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exchange-partner-name {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.exchange-partner-uni {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.exchange-card-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.exchange-dir-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+  padding: 2px 10px;
+  border-radius: 99px;
+  font-family: 'Syne', sans-serif;
+}
+
+/* Exchange Skills display */
+.exchange-skills-wrap {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.exchange-skill-block {
+  padding: 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid;
+}
+
+.exchange-skill-block.offered {
+  background: rgba(124,58,237,0.08);
+  border-color: rgba(124,58,237,0.2);
+}
+
+.exchange-skill-block.wanted {
+  background: rgba(6,182,212,0.08);
+  border-color: rgba(6,182,212,0.2);
+}
+
+.exchange-block-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.exchange-block-skill {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.exchange-block-desc {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.exchange-swap-icon {
+  font-size: 1.2rem;
+  color: var(--accent2);
+  text-align: center;
+}
+
+.exchange-message {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: var(--bg-card2);
+  border-left: 3px solid var(--accent);
+  padding: 10px 14px;
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  margin-bottom: 12px;
+  font-style: italic;
+}
+
+.exchange-message-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-style: normal;
+}
+
+.exchange-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.exchange-date {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.exchange-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .exchange-skills-wrap { grid-template-columns: 1fr; }
+  .exchange-swap-icon { display: none; }
+  .exchange-card-footer { flex-direction: column; align-items: flex-start; gap: 10px; }
+}

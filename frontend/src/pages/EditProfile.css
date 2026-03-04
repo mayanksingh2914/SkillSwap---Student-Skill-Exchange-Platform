@@ -1,0 +1,60 @@
+.edit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.photo-upload-area {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.edit-avatar {
+  border: 3px solid rgba(124,58,237,0.3);
+}
+
+.add-skill-form {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.skills-edit-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.skill-edit-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: var(--bg-card2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.skill-edit-name {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.skill-edit-meta {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.skills-edit-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 768px) {
+  .edit-grid { grid-template-columns: 1fr; }
+  .photo-upload-area { flex-direction: column; align-items: flex-start; }
+}
